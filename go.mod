@@ -4,12 +4,12 @@ go 1.26.0
 
 require (
 	github.com/carlmjohnson/be v0.25.2
-	github.com/go-ap/activitypub v0.0.0-20261223191506-5c3003f5d1f7
+	github.com/go-ap/activitypub v0.0.0-20261225113052-b7bbc95d8ffd
 	github.com/go-ap/cache v0.0.0-20261223191729-d76eb2a30df6
 	github.com/go-ap/errors v0.0.0-20261107170344-5391268d9d2c
-	github.com/go-ap/filters v0.0.0-20261223191858-6f47233c4be3
+	github.com/go-ap/filters v0.0.0-20261225113525-a5dc3217838d
 	github.com/go-ap/jsonld v0.0.0-20261107170435-a7bb5ba3f894
-	github.com/go-ap/storage-conformance-suite v0.0.0-20261223192336-e7440f4e57b9
+	github.com/go-ap/storage-conformance-suite v0.0.0-20261225114301-cce08d2d88fb
 	github.com/google/go-cmp v0.7.0
 	github.com/leporo/sqlf v1.4.0
 	github.com/mattn/go-sqlite3 v1.14.55
@@ -55,7 +55,7 @@ require (
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
 	gopkg.in/neurosnap/sentences.v1 v1.0.7 // indirect
-	modernc.org/libc v1.83.4 // indirect
+	modernc.org/libc v1.83.5 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.2 // indirect
 	quamina.net/go/quamina/v2 v2.0.3 // indirect
